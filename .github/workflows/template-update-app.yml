@@ -1,0 +1,42 @@
+# Custom template-update workflow
+# Replaces the generated update-template.yml, which must be disabled in the
+# Uses a GitHub App token instead of GH_PAT or the default GITHUB_TOKEN, because the default token is read-only for workflow files.
+
+name: Template Update (GitHub App)
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  repository_dispatch:
+    types: [update_template]
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.repository }}-template-update-app
+  cancel-in-progress: false
+
+jobs:
+  update-template:
+    name: Update template (GitHub App)
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Generate GitHub App token
+        id: app-token
+        uses: actions/create-github-app-token@v2
+        with:
+          client-id: ${{ vars.GH_APP_ID }}
+          private-key: ${{ secrets.GH_APP_PRIVATE_KEY }}
+
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.head_ref || github.ref_name }}
+          token: ${{ steps.app-token.outputs.token }}
+
+      - name: Update template
+        uses: upptime/uptime-monitor@master
+        with:
+          command: "update-template"
+        env:
+          GH_PAT: ${{ steps.app-token.outputs.token }}
