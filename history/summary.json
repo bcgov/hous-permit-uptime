@@ -4,16 +4,16 @@
     "url": "https://buildingpermit.gov.bc.ca",
     "icon": "https://icons.duckduckgo.com/ip3/buildingpermit.gov.bc.ca.ico",
     "slug": "building-permit-hub",
-    "status": "up",
-    "uptime": "98.48%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.93%",
-    "uptimeYear": "98.48%",
+    "status": "down",
+    "uptime": "98.49%",
+    "uptimeDay": "98.96%",
+    "uptimeWeek": "99.85%",
+    "uptimeMonth": "99.90%",
+    "uptimeYear": "98.49%",
     "time": 369,
-    "timeDay": 169,
-    "timeWeek": 412,
-    "timeMonth": 369,
+    "timeDay": 491,
+    "timeWeek": 399,
+    "timeMonth": 372,
     "timeYear": 369,
     "dailyMinutesDown": {
       "2026-07-14": 61,
@@ -54,7 +54,8 @@
       "2026-08-25": 55,
       "2026-08-26": 97,
       "2026-08-27": 193,
-      "2026-11-18": 30
+      "2026-11-18": 30,
+      "2026-12-05": 15
     }
   },
   {
@@ -68,11 +69,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
-    "time": 482,
-    "timeDay": 524,
-    "timeWeek": 382,
+    "time": 481,
+    "timeDay": 405,
+    "timeWeek": 393,
     "timeMonth": 428,
-    "timeYear": 482,
+    "timeYear": 481,
     "dailyMinutesDown": {
       "2026-07-25": 22
     }
@@ -82,17 +83,17 @@
     "url": "https://geocoder.api.gov.bc.ca/sites",
     "icon": "https://icons.duckduckgo.com/ip3/geocoder.api.gov.bc.ca.ico",
     "slug": "external-dependencies-bc-address-geocoder",
-    "status": "up",
+    "status": "down",
     "uptime": "98.78%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.95%",
+    "uptimeDay": "99.30%",
+    "uptimeWeek": "99.90%",
+    "uptimeMonth": "99.93%",
     "uptimeYear": "98.78%",
-    "time": 509,
-    "timeDay": 181,
-    "timeWeek": 651,
-    "timeMonth": 499,
-    "timeYear": 509,
+    "time": 508,
+    "timeDay": 446,
+    "timeWeek": 592,
+    "timeMonth": 494,
+    "timeYear": 508,
     "dailyMinutesDown": {
       "2026-07-14": 19,
       "2026-07-15": 92,
@@ -128,7 +129,8 @@
       "2026-08-25": 46,
       "2026-08-26": 67,
       "2026-08-27": 189,
-      "2026-11-18": 21
+      "2026-11-18": 21,
+      "2026-12-05": 10
     }
   },
   {
@@ -136,16 +138,16 @@
     "url": "https://maps.gov.bc.ca/arcserver/rest/",
     "icon": "https://icons.duckduckgo.com/ip3/maps.gov.bc.ca.ico",
     "slug": "external-dependencies-ltsa-parcel-map-bc",
-    "status": "up",
+    "status": "down",
     "uptime": "99.01%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "99.93%",
-    "uptimeMonth": "99.74%",
+    "uptimeDay": "99.64%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.73%",
     "uptimeYear": "99.01%",
     "time": 358,
-    "timeDay": 93,
-    "timeWeek": 468,
-    "timeMonth": 759,
+    "timeDay": 357,
+    "timeWeek": 296,
+    "timeMonth": 761,
     "timeYear": 358,
     "dailyMinutesDown": {
       "2026-07-15": 59,
@@ -185,7 +187,8 @@
       "2026-11-18": 35,
       "2026-11-19": 8,
       "2026-11-20": 9,
-      "2026-11-28": 7
+      "2026-11-28": 7,
+      "2026-12-05": 5
     }
   },
   {
@@ -193,17 +196,17 @@
     "url": "https://delivery.maps.gov.bc.ca/arcgis/rest/",
     "icon": "https://icons.duckduckgo.com/ip3/delivery.maps.gov.bc.ca.ico",
     "slug": "external-dependencies-bc-admin-boundaries",
-    "status": "up",
+    "status": "down",
     "uptime": "99.74%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.98%",
     "uptimeYear": "99.74%",
-    "time": 343,
-    "timeDay": 116,
-    "timeWeek": 313,
-    "timeMonth": 350,
-    "timeYear": 343,
+    "time": 342,
+    "timeDay": 244,
+    "timeWeek": 285,
+    "timeMonth": 348,
+    "timeYear": 342,
     "dailyMinutesDown": {
       "2026-07-15": 66,
       "2026-07-16": 66,
@@ -218,7 +221,8 @@
       "2026-10-27": 24,
       "2026-10-29": 8,
       "2026-11-17": 8,
-      "2026-11-18": 2
+      "2026-11-18": 2,
+      "2026-12-05": 0
     }
   },
   {
@@ -233,9 +237,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 184,
-    "timeDay": 228,
-    "timeWeek": 220,
-    "timeMonth": 168,
+    "timeDay": 121,
+    "timeWeek": 206,
+    "timeMonth": 166,
     "timeYear": 184,
     "dailyMinutesDown": {}
   },
@@ -250,11 +254,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.76%",
-    "time": 1346,
-    "timeDay": 18860,
+    "time": 1340,
+    "timeDay": 328,
     "timeWeek": 3377,
-    "timeMonth": 1189,
-    "timeYear": 1346,
+    "timeMonth": 1184,
+    "timeYear": 1340,
     "dailyMinutesDown": {
       "2026-07-25": 16,
       "2026-07-28": 30,
@@ -281,11 +285,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
-    "time": 583,
-    "timeDay": 3187,
-    "timeWeek": 887,
-    "timeMonth": 628,
-    "timeYear": 583,
+    "time": 581,
+    "timeDay": 382,
+    "timeWeek": 871,
+    "timeMonth": 624,
+    "timeYear": 581,
     "dailyMinutesDown": {
       "2026-07-25": 17
     }
