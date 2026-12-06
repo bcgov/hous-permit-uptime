@@ -1,7 +1,7 @@
 url: https://maps.gov.bc.ca/arcserver/rest/
-status: down
-code: 503
-responseTime: 1233
-lastUpdated: 2026-12-06T13:26:26.857Z
+status: up
+code: 200
+responseTime: 774
+lastUpdated: 2026-12-06T13:34:40.080Z
 startTime: 2026-07-14T15:41:27.158Z
 generator: Upptime <https://github.com/upptime/upptime>
