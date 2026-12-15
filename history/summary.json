@@ -249,17 +249,17 @@
     "url": "https://status.archistar.ai/api/v2/components/nltw0ymw9qx0.json",
     "icon": "https://icons.duckduckgo.com/ip3/status.archistar.ai.ico",
     "slug": "external-service-archistar-platform-canada",
-    "status": "down",
-    "uptime": "99.77%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "99.81%",
-    "uptimeMonth": "99.96%",
-    "uptimeYear": "99.77%",
-    "time": 1269,
-    "timeDay": 136,
-    "timeWeek": 249,
-    "timeMonth": 955,
-    "timeYear": 1269,
+    "status": "up",
+    "uptime": "99.76%",
+    "uptimeDay": "98.54%",
+    "uptimeWeek": "99.60%",
+    "uptimeMonth": "99.91%",
+    "uptimeYear": "99.76%",
+    "time": 1264,
+    "timeDay": 177,
+    "timeWeek": 250,
+    "timeMonth": 934,
+    "timeYear": 1264,
     "dailyMinutesDown": {
       "2026-07-25": 16,
       "2026-07-28": 30,
@@ -274,7 +274,7 @@
       "2026-10-28": 9,
       "2026-10-29": 17,
       "2026-12-13": 19,
-      "2026-12-15": 0
+      "2026-12-15": 21
     }
   },
   {
